@@ -3,7 +3,7 @@
 !pip install aixplain pandas streamlit --upgrade -q
 
 import os
-os.environ["AIXPLAIN_API_KEY"] = "f42fae9e414932e1991b589cf28c95317e240a0bd7d52d4aa0c87ab400231c88"
+os.environ["AIXPLAIN_API_KEY"] = "Ur_api_key"
 import time
 from aixplain.factories import AgentFactory, ModelFactory, IndexFactory, ToolFactory
 from aixplain.enums import Function, Language
